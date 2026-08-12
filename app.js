@@ -1,0 +1,1 @@
+console.log("Git and GitHub practical project started successfully!");
